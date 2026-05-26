@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+app.sqlite3
+client_secret_922763772802-69bfcjpulcrqdn9efs7jhrp4g5ih1mp0.apps.googleusercontent.com.json
